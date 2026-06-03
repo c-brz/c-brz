@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+Data Science • AI/ML • Computer Vision
+
 <!--
 **c-brz/c-brz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
